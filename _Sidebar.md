@@ -1,3 +1,5 @@
+* [Working with Aspose.Storage](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Storage)
+* [Working with Aspose.Barcode](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Barcode)
 * [Working with Aspose.Ocr](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Ocr)
 * [Working with Aspose.Pdf](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Pdf)
 * [Working with Aspose.Slides](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Slides)
