@@ -6,5 +6,6 @@
 * [Working with Aspose.Cells](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Cells)
 * [Working with Aspose.Words](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Words)
 * [Working with Aspose.Tasks](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Tasks)
+ * [Working with project document file formats](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-project-document-file-formats)
 * [Working with Aspose.Email](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Aspose.Email)
  * [Working with Email file formats using Aspose.Email ](https://github.com/asposemarketplace/Aspose_for_Node.js/wiki/Working-with-Email-file-formats-using-Aspose.Email)
